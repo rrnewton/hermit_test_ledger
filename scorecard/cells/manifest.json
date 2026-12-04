@@ -5,11 +5,11 @@
     {
       "bytes": 44561578,
       "path": "scorecard/cells/part-0000",
-      "sha256": "f6e4b85f5fd096e24379ef3c83b76d3267d748530cb5e59d91f6f0418c60b6c9"
+      "sha256": "9f630fd80da446ac1587ad3a0951419f184096f3fdd6e3254f8c77d3cdc18133"
     }
   ],
-  "parts_commit": "3f9dde14a054f7756c18498ad27fbe8f41c86c5f",
+  "parts_commit": "aab88408fefe65c39cd9ee4f21914a050fcbc126",
   "path": "scorecard/cells.json",
   "schema": "hermit-test-ledger-scorecard-cells/v2",
-  "sha256": "f6e4b85f5fd096e24379ef3c83b76d3267d748530cb5e59d91f6f0418c60b6c9"
+  "sha256": "9f630fd80da446ac1587ad3a0951419f184096f3fdd6e3254f8c77d3cdc18133"
 }
