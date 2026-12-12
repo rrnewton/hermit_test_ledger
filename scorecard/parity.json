@@ -1,23 +1,23 @@
 {
   "schema": "parity-summary/v6",
   "generated_from": {
-    "window_store_sha256": "eed320a528ae567291bf05f491144f9dea2689c16d59ae96e22e3ba2a627217b",
-    "series_commit": "a1c62904b6695a40b40692b579e83479461d2fa0",
+    "window_store_sha256": "dedb50c8f62d98501c1e450084cbc14b09b1f0aee796c4d40789c5f2e1d6ab65",
+    "series_commit": "2bfd0c4a3c42540f8e2cc9104a6f26b6de25cfa6",
     "tool_hermit_commit": "7e6edf2139deed774aa96eef74e2dc0f01191645"
   },
   "store_present": true,
-  "window_rows_read": 3364296,
+  "window_rows_read": 3367371,
   "producers": [
     {
       "producer": "validate",
-      "run_id": "validate-post-land-0b93547b89ec-20261211T071836Z-5211e6a213a1",
-      "hermit_sha": "0b93547b89ec9f3292cd2e791b9639819d93fd37",
+      "run_id": "validate-post-land-d7cdc7fcb6f5-20261211T102624Z-8cd1d91c0bbe",
+      "hermit_sha": "d7cdc7fcb6f5a47b67f1b7b6a7bf637e3331d834",
       "conflicting_hermit_shas": [],
       "depth": {
-        "commits": 1066,
-        "first_parent": 1066
+        "commits": 1070,
+        "first_parent": 1070
       },
-      "emitted_at": "2026-12-11T07:43:41Z",
+      "emitted_at": "2026-12-11T10:50:49Z",
       "source_tree_dirty": false,
       "line": "parity: 369/3075 matched; selected 3075 of 3075 committed; population 3075: mean 0.167 over 3075 (369 full, 866 partial, 1840 zero: candidate-not-enabled 812, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.416 over 1235 [inputs equalized for 1221 of 1235 credited: mean 0.420 over 1221 with equal inputs; mean 0.030 over 14 with unequal inputs]",
       "committed_unknown": null,
@@ -46893,7 +46893,7 @@
           "first_divergent_record": 638,
           "first_difference_field": "token 3: `[sched-step5]` vs `[dtid`",
           "first_difference_syscall": 96,
-          "reference_message": "INFO detcore::scheduler: [sched-step5] >>>>>>>\n\n COMMIT turn 34, dettid 3 using resources {WaitChild { parent: DetPid(3), spec: ChildWaitSpec { selector: Any, owner: None, exit_class: Sigchld } }: R}, on previously committed 1_767_225_600.025_653_320s",
+          "reference_message": "INFO detcore::scheduler: [sched-step5] >>>>>>>\n\n COMMIT turn 34, dettid 3 using resources {WaitChild { parent: DetPid(3), spec: ChildWaitSpec { selector: Any, owner: None, exit_class: Sigchld } }: R}, on previously committed 1_767_225_600.025_653_180s",
           "candidate_message": "INFO detcore::scheduler: [dtid 3] SIGCHLD blocked by its receiver stays pending; waking no thread.",
           "lane": "portable",
           "node": "manifest_compat"
@@ -173541,7 +173541,7 @@
       },
       "emitted_at": "2026-12-11T07:43:41Z",
       "source_tree_dirty": false,
-      "headline": true,
+      "headline": false,
       "line": "parity: 369/3075 matched; selected 3075 of 3075 committed; population 3075: mean 0.167 over 3075 (369 full, 866 partial, 1840 zero: candidate-not-enabled 812, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.416 over 1235 [inputs equalized for 1221 of 1235 credited: mean 0.420 over 1221 with equal inputs; mean 0.030 over 14 with unequal inputs]"
     },
     {
@@ -174206,6 +174206,19 @@
       "source_tree_dirty": false,
       "headline": false,
       "line": "parity: 369/3075 matched; selected 3075 of 3075 committed; population 3075: mean 0.167 over 3075 (369 full, 865 partial, 1841 zero: timeout 1, crash 1, candidate-not-enabled 812, candidate-not-selected 472, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.416 over 1234 [inputs equalized for 1220 of 1234 credited: mean 0.421 over 1220 with equal inputs; mean 0.030 over 14 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
+      "run_id": "validate-post-land-d7cdc7fcb6f5-20261211T102624Z-8cd1d91c0bbe",
+      "hermit_sha": "d7cdc7fcb6f5a47b67f1b7b6a7bf637e3331d834",
+      "depth": {
+        "commits": 1070,
+        "first_parent": 1070
+      },
+      "emitted_at": "2026-12-11T10:50:49Z",
+      "source_tree_dirty": false,
+      "headline": true,
+      "line": "parity: 369/3075 matched; selected 3075 of 3075 committed; population 3075: mean 0.167 over 3075 (369 full, 866 partial, 1840 zero: candidate-not-enabled 812, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.416 over 1235 [inputs equalized for 1221 of 1235 credited: mean 0.420 over 1221 with equal inputs; mean 0.030 over 14 with unequal inputs]"
     },
     {
       "producer": "validate",
