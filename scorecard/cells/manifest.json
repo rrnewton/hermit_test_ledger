@@ -1,15 +1,15 @@
 {
-  "bytes": 44571312,
+  "bytes": 44572076,
   "part_max_bytes": 50331648,
   "parts": [
     {
-      "bytes": 44571312,
+      "bytes": 44572076,
       "path": "scorecard/cells/part-0000",
-      "sha256": "199873aa29a3c34e524cb1deb0aa9cbc8fbd163c97d1c494ee3a362b9dbf6806"
+      "sha256": "fcd76b4baa991478146667ea02b2ac7289e8675daf98c8e49eeaf5e3ef9d16d4"
     }
   ],
-  "parts_commit": "428b865f84111bc1bb1d101b2d2a6eaaba67e467",
+  "parts_commit": "79bf72136f5c24bc25c6a6bdc419d62978af7899",
   "path": "scorecard/cells.json",
   "schema": "hermit-test-ledger-scorecard-cells/v2",
-  "sha256": "199873aa29a3c34e524cb1deb0aa9cbc8fbd163c97d1c494ee3a362b9dbf6806"
+  "sha256": "fcd76b4baa991478146667ea02b2ac7289e8675daf98c8e49eeaf5e3ef9d16d4"
 }

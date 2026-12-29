@@ -1,18 +1,18 @@
 {
   "local_sources": [],
-  "rows": 5894041,
-  "rows_sha256": "2b64f7bdbae323659abbf6fedcedaa9ba4b4667ab3e97ca5862fe8790762f960",
+  "rows": 5913652,
+  "rows_sha256": "94cdbd36f87cf6d540150d1c80084516a74926c96cc0cb6288df36e2a005b6fe",
   "schema": "hermit-test-ledger/v1",
   "scorecard": {
-    "scorecard/SCORECARD.md": "5e52656aa58aeb508e7524c52bc486f5bba00382a61d4ecaf29bc4df5ecf27a6",
-    "scorecard/cells.json": "199873aa29a3c34e524cb1deb0aa9cbc8fbd163c97d1c494ee3a362b9dbf6806",
-    "scorecard/parity.json": "0f40aebcfed0c610ce43f6fc623a295eeabcc12b005a0c62bb90f7dcc39c4a31"
+    "scorecard/SCORECARD.md": "341bc37911e992ae28b82121c5e4d57a813135671a2509e418e7527022a4c3ad",
+    "scorecard/cells.json": "fcd76b4baa991478146667ea02b2ac7289e8675daf98c8e49eeaf5e3ef9d16d4",
+    "scorecard/parity.json": "654a4433832873e7b8f9a6c37d3bdeeb85a6319f829a3253fa20fa0df64fb4de"
   },
-  "scorecard_hermit_commit": "4a776910c90cfc95b226133d8c5afd5570ae5076",
-  "scorecard_hermit_commit_time": 1798427840,
-  "scorecard_tool_hermit_commit": "4a776910c90cfc95b226133d8c5afd5570ae5076",
-  "series_commit": "8282bfce4eec9a12960b9e161b21ab3f38307ff7",
-  "source_commit": "8282bfce4eec9a12960b9e161b21ab3f38307ff7",
+  "scorecard_hermit_commit": "444666057c21789ba9bac0b7305bb2c08fb9a250",
+  "scorecard_hermit_commit_time": 1798503472,
+  "scorecard_tool_hermit_commit": "444666057c21789ba9bac0b7305bb2c08fb9a250",
+  "series_commit": "3546febdd82f2aad476d4d9a885bdfa6ba8f1f68",
+  "source_commit": "3546febdd82f2aad476d4d9a885bdfa6ba8f1f68",
   "source_repository": "https://github.com/rrnewton/hermit_test_ledger.git",
-  "source_tree": "1b4a8b7ae238823c4261661ed8dd69cad59dd547"
+  "source_tree": "d6d85decb10c7b476d13a8616f85d2ad687eb7de"
 }
