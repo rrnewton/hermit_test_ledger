@@ -1,12 +1,12 @@
 {
   "schema": "parity-summary/v6",
   "generated_from": {
-    "window_store_sha256": "5e5804e7b1a7339ba01d22f88a493eaa21740b42d53807d6c71911f45a2f4725",
-    "series_commit": "998855fe51414590e8276a0942271b22bc19a5b1",
+    "window_store_sha256": "5571a4e916066dc3d36c4260e5070b1dc8ba426672c6940c58621834e504aeff",
+    "series_commit": "5220e69822e866d7a79bd3b95204edc2bb2ca056",
     "tool_hermit_commit": "2bf4dfa6963ba5df709da46ed71b13c0930e4087"
   },
   "store_present": true,
-  "window_rows_read": 3393521,
+  "window_rows_read": 3422641,
   "producers": [
     {
       "producer": "validate",
@@ -97181,6 +97181,16 @@
     },
     {
       "producer": "validate",
+      "run_id": "validate-coord-backends449-ef92ffbca1b3-1798817053891004791-2450341-ec938229",
+      "hermit_sha": "ef92ffbca1b37dac5061b3d84c3395bc31683834",
+      "depth": null,
+      "emitted_at": "2027-01-01T15:50:06Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 476/3080 matched; committed selection unknown; population 3080: mean 0.190 over 3080 (476 full, 765 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.471 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.475 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
       "run_id": "validate-coord-itvfix-57883eff8f3d-1791046213891728858-2276425-f9271a9e",
       "hermit_sha": "57883eff8f3df13e71fce2b4e181ca4e548181d8",
       "depth": {
@@ -102674,6 +102684,19 @@
     },
     {
       "producer": "validate",
+      "run_id": "validate-muse-fdexp2-449-f46db1995535-1798838158701229230-2762879-3628dd13",
+      "hermit_sha": "f46db1995535415eaed20c9c01910a5595ead202",
+      "depth": {
+        "commits": 1233,
+        "first_parent": 1233
+      },
+      "emitted_at": "2027-01-01T21:59:02Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 476/3080 matched; selected 3080 of 3080 committed; population 3080: mean 0.190 over 3080 (476 full, 765 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.471 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.475 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
       "run_id": "validate-muse-gates918449-303651f49f96-1798725802324784463-4145417-4ae5a6ce",
       "hermit_sha": "303651f49f969ce15dbc433442f5d36560021c60",
       "depth": {
@@ -102713,6 +102736,19 @@
     },
     {
       "producer": "validate",
+      "run_id": "validate-muse-gates918449-d964ed90833a-1798797439961061853-1811995-f95fa3bf",
+      "hermit_sha": "d964ed90833a4f3c6a620628ef15be58d2b91570",
+      "depth": {
+        "commits": 1221,
+        "first_parent": 1221
+      },
+      "emitted_at": "2027-01-01T10:25:24Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 260/1520 matched; selected 1520 of 3080 committed (partial); population 1520: mean 0.202 over 1520 (260 full, 490 partial, 770 zero: candidate-not-enabled 265, candidate-not-selected 240, no-result-row 265); excluded: 0 reference without golden; 0 not compared; measured mean 0.409 over 750 [inputs equalized for 739 of 750 credited: mean 0.415 over 739 with equal inputs; mean 0.021 over 11 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
       "run_id": "validate-muse-imgrebuild-7eb2a88dfcc5-1795422601025841616-4003614-15509b74",
       "hermit_sha": "7eb2a88dfcc530818539de836fa0b45e12aa2bd3",
       "depth": null,
@@ -102733,10 +102769,43 @@
     },
     {
       "producer": "validate",
+      "run_id": "validate-muse-kvmhang449-f9366bb43910-1798807450022138964-2106957-84e9ed9c",
+      "hermit_sha": "f9366bb43910cdc10bb047307e32e912bf44256f",
+      "depth": {
+        "commits": 1225,
+        "first_parent": 1225
+      },
+      "emitted_at": "2027-01-01T13:08:48Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 459/2960 matched; selected 2960 of 3080 committed (partial); population 2960: mean 0.190 over 2960 (459 full, 746 partial, 1755 zero: candidate-not-enabled 752, candidate-not-selected 469, no-result-row 534); excluded: 0 reference without golden; 0 not compared; measured mean 0.467 over 1205 [inputs equalized for 1192 of 1205 credited: mean 0.472 over 1192 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
+      "run_id": "validate-muse-mega449-40c56e508db2-1798821579512629489-1390239-9b8aeeeb",
+      "hermit_sha": "40c56e508db2d8a670c59b46ec8485625eb4eb0c",
+      "depth": null,
+      "emitted_at": "2027-01-01T17:15:05Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 476/3080 matched; committed selection unknown; population 3080: mean 0.190 over 3080 (476 full, 765 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.471 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.476 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
       "run_id": "validate-muse-mega449-a84beb4ef697-1798765783062645956-1284756-500e567c",
       "hermit_sha": "a84beb4ef697542c5c95a854b52af5d6975ff583",
       "depth": null,
       "emitted_at": "2027-01-01T01:39:10Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 10/3080 matched; committed selection unknown; population 3080: mean 0.123 over 3080 (10 full, 1231 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.305 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.308 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
+      "run_id": "validate-muse-mega449-b8444321dccc-1798793522185662233-3732683-8fb9b1e1",
+      "hermit_sha": "b8444321dccc6ae978302899bc44b387109393e2",
+      "depth": null,
+      "emitted_at": "2027-01-01T09:22:21Z",
       "source_tree_dirty": false,
       "headline": false,
       "line": "parity: 10/3080 matched; committed selection unknown; population 3080: mean 0.123 over 3080 (10 full, 1231 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.305 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.308 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
@@ -102760,6 +102829,16 @@
       "source_tree_dirty": false,
       "headline": false,
       "line": "parity: 356/3080 matched; committed selection unknown; population 3080: mean 0.148 over 3080 (356 full, 885 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.367 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.371 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
+      "run_id": "validate-muse-pin9449-6264690532ba-1798853792080993495-1721069-fdc8c46b",
+      "hermit_sha": "6264690532baba5bf23cfbfe0a21697c84fdb390",
+      "depth": null,
+      "emitted_at": "2027-01-02T02:03:46Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 478/3080 matched; committed selection unknown; population 3080: mean 0.190 over 3080 (478 full, 763 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.472 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.477 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
     },
     {
       "producer": "validate",
@@ -107000,6 +107079,19 @@
     },
     {
       "producer": "validate",
+      "run_id": "validate-post-land-1edfd48eecac-20270101T131032Z-584b28f23618",
+      "hermit_sha": "1edfd48eecac85fb7cfb15df70a293107d4ed399",
+      "depth": {
+        "commits": 1224,
+        "first_parent": 1224
+      },
+      "emitted_at": "2027-01-01T13:46:22Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 356/3080 matched; selected 3080 of 3080 committed; population 3080: mean 0.148 over 3080 (356 full, 885 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.367 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.371 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
       "run_id": "validate-post-land-2248f43fea6a-20261202T030825Z-fbd97311c6eb",
       "hermit_sha": "2248f43fea6a238122df2fb2c4b78db83c9d29a4",
       "depth": {
@@ -107153,6 +107245,19 @@
       "source_tree_dirty": false,
       "headline": false,
       "line": "parity: 3/3075 matched; selected 3075 of 3075 committed; population 2991: mean 0.001 over 2991 (3 full, 4 partial, 2984 zero: crash 1, candidate-not-enabled 12, candidate-not-selected 1, no-result-row 5, record-missing 2965); excluded: 84 reference without golden: no-result-row 84; 0 not compared; measured mean 0.483 over 7"
+    },
+    {
+      "producer": "validate",
+      "run_id": "validate-post-land-4e1cb992b050-20270101T172131Z-ac2ca1871a62",
+      "hermit_sha": "4e1cb992b050a49d950a07cce0c5dd0919cd24a3",
+      "depth": {
+        "commits": 1228,
+        "first_parent": 1228
+      },
+      "emitted_at": "2027-01-01T17:49:31Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 476/3080 matched; selected 3080 of 3080 committed; population 3080: mean 0.190 over 3080 (476 full, 765 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.471 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.475 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
     },
     {
       "producer": "validate",
@@ -107465,6 +107570,19 @@
       "source_tree_dirty": false,
       "headline": false,
       "line": "parity: 369/3075 matched; selected 3075 of 3075 committed; population 3075: mean 0.167 over 3075 (369 full, 865 partial, 1841 zero: timeout 1, crash 1, candidate-not-enabled 812, candidate-not-selected 472, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.416 over 1234 [inputs equalized for 1220 of 1234 credited: mean 0.421 over 1220 with equal inputs; mean 0.030 over 14 with unequal inputs]"
+    },
+    {
+      "producer": "validate",
+      "run_id": "validate-post-land-b6ed88211d41-20270101T104158Z-f8739385bd76",
+      "hermit_sha": "b6ed88211d41fa9b2279fe2e8312e913b4b7a9b0",
+      "depth": {
+        "commits": 1222,
+        "first_parent": 1222
+      },
+      "emitted_at": "2027-01-01T11:12:55Z",
+      "source_tree_dirty": false,
+      "headline": false,
+      "line": "parity: 356/3080 matched; selected 3080 of 3080 committed; population 3080: mean 0.148 over 3080 (356 full, 885 partial, 1839 zero: candidate-not-enabled 811, candidate-not-selected 473, no-result-row 555); excluded: 0 reference without golden; 0 not compared; measured mean 0.367 over 1241 [inputs equalized for 1228 of 1241 credited: mean 0.371 over 1228 with equal inputs; mean 0.021 over 13 with unequal inputs]"
     },
     {
       "producer": "validate",
