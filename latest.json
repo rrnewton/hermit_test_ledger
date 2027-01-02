@@ -4,15 +4,15 @@
   "rows_sha256": "c633e18209b791d82f1db7eb9eed1183eaae8e8f2f277e75ea2966d078ee5278",
   "schema": "hermit-test-ledger/v1",
   "scorecard": {
-    "scorecard/SCORECARD.md": "0c78038f8758cbb7b260b21a65dbad4d67ac309e5a5b19fed7db97863508c1a8",
+    "scorecard/SCORECARD.md": "f4de1fcf502d7b9aef12ed70be77e92e8090838ba9884685a9c9b302bf66330b",
     "scorecard/cells.json": "545321682bef2c6d98307713e2e8e40e0501030967942d0420bc47d40945b2f3",
-    "scorecard/parity.json": "324baceb135fdae43f9abbdb1bd78a6e26a738b257236f4cad928c2d4ad0a584"
+    "scorecard/parity.json": "2ee53f39bf4fc1db1c0c39e66e7568efa322c5d958cab7b9a7b0a5fa4496d187"
   },
   "scorecard_hermit_commit": "2bf4dfa6963ba5df709da46ed71b13c0930e4087",
   "scorecard_hermit_commit_time": 1798594999,
   "scorecard_tool_hermit_commit": "2bf4dfa6963ba5df709da46ed71b13c0930e4087",
-  "series_commit": "5220e69822e866d7a79bd3b95204edc2bb2ca056",
-  "source_commit": "5220e69822e866d7a79bd3b95204edc2bb2ca056",
+  "series_commit": "0e28eb826ffc510fccac23da9deed88e89d969ad",
+  "source_commit": "0e28eb826ffc510fccac23da9deed88e89d969ad",
   "source_repository": "https://github.com/rrnewton/hermit_test_ledger.git",
   "source_tree": "ea5677677a0880ea53838acec08d9bc6facdfaaa"
 }
